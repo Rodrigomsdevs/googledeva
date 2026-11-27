@@ -1,0 +1,8 @@
+{
+  "name": "eVigia — Monitoramento e Proteção de Computadores para Empresas",
+  "description": "Monitore a produtividade, bloqueie pendrive, sites e programas e receba alertas na hora com o Radar de Palavras. A partir de R$ 19,90 por máquina. Teste grátis por 7 dias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
